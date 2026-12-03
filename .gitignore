@@ -1,0 +1,44 @@
+# Python environment and cache
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.cache
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.temp
+*.log
+
+# Uploaded and processed videos
+backend/uploads/*
+backend/results/*
+!backend/results/.gitkeep
+
+# Generated predictions
+runs/detect/predict-*/
+runs/detect/val-*/
+
+# Temporary frames and outputs
+frame_3000.jpg
+output/*.mp4
+
+# Large temporary AVI files
+*.avi
+# Python cache and environment
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Generated website videos
+backend/uploads/*
+backend/results/*
+!backend/results/.gitkeep
+
+# Temporary files
+*.log
+*.temp

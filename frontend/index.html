@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Badminton Footwork Detection</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Badminton Footwork Detection</h1>
+
+        <p class="subtitle">
+            Upload a badminton video to analyze player footwork
+        </p>
+
+
+        <!-- Upload Section -->
+
+        <div class="upload-box">
+
+            <input
+                type="file"
+                id="videoInput"
+                accept="video/*"
+            >
+
+            <button id="analyzeButton">
+                Analyze Video
+            </button>
+
+            <p id="status"></p>
+
+        </div>
+
+
+        <!-- Player Selection -->
+
+        <div id="playersSection" class="section hidden">
+
+            <h2>Select Player</h2>
+
+            <p>
+                Select a player to view their footwork performance.
+            </p>
+
+            <div class="players">
+
+                <button
+                    class="player-card"
+                    data-player="PLAYER A"
+                >
+                    <h3>PLAYER A</h3>
+                    <p>View Performance</p>
+                </button>
+
+
+                <button
+                    class="player-card"
+                    data-player="PLAYER B"
+                >
+                    <h3>PLAYER B</h3>
+                    <p>View Performance</p>
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- Player Performance -->
+
+        <div id="performanceSection" class="section hidden">
+
+            <button id="backButton">
+                ← Back to Players
+            </button>
+
+            <h2 id="selectedPlayer">
+                Player Performance
+            </h2>
+
+            <div id="performanceResults"></div>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js?v=2"></script>
+
+</body>
+
+</html>
